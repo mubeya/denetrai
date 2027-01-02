@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:56:34.195Z",
+  "generatedAt": "2027-01-02T16:07:09.857Z",
   "rulesVersion": "2026-05-20T18:16:08.866Z",
   "source": "projects.xlsx",
   "summary": {
@@ -86,8 +86,8 @@
         }
       },
       "ai": {
-        "ozet": "Mavi Liman Tic.'nin projesinde kapama tarihi aşılmış ve aktif proje sayısı limitin üzerinde. Eksik belge riski bulunmaktadır.",
-        "aksiyon": "Müşteri ile iletişime geçilerek eksik belgelerin tamamlanması sağlanmalıdır."
+        "ozet": "Mavi Liman Tic. projesinde kapama tarihi aşılmış ve aktif proje sayısı limitin üzerinde. Bu durum yüksek risk taşımaktadır.",
+        "aksiyon": "Müşteri ile iletişime geçerek kapama tarihini ve belgeleri güncelleyiniz."
       }
     },
     {
@@ -166,8 +166,8 @@
         }
       },
       "ai": {
-        "ozet": "Anadolu Gıda San.'ın projesinde kapama tarihi aşılmış ve aktif proje sayısı limitin üzerinde. Ödeme ve belge tutarları uyumlu görünmektedir.",
-        "aksiyon": "Proje kapama tarihinin güncellenmesi ve belgelerin tamamlanması için müşteri ile görüşülmelidir."
+        "ozet": "Anadolu Gıda San. projesinde kapama tarihi aşılmış ve aktif proje sayısı limitin üzerinde. Risk seviyesi yüksektir.",
+        "aksiyon": "Müşteri ile görüşerek gerekli belgelerin tamamlanmasını sağlayınız."
       }
     },
     {
@@ -246,8 +246,8 @@
         }
       },
       "ai": {
-        "ozet": "Doğa Enerji Ltd.'nin projesinde kapama tarihi aşılmış ve eksik onay belgeleri bulunmaktadır. Limit aşımı riski mevcuttur.",
-        "aksiyon": "Gerekli onay belgelerinin temin edilmesi için müşteri ile acil olarak iletişime geçilmelidir."
+        "ozet": "Doğa Enerji Ltd. projesinde kapama tarihi normal kurala göre aşılmış ve belgelerde eksiklikler mevcut. Yüksek risk söz konusudur.",
+        "aksiyon": "Eksik belgelerin tamamlanması için müşteri ile acil iletişime geçiniz."
       }
     },
     {
@@ -326,8 +326,8 @@
         }
       },
       "ai": {
-        "ozet": "Yıldız Üretim A.Ş.'nin projesinde kapama tarihi aşılmış ve eksik belge riski tespit edilmiştir. Proje adedi limit içindedir.",
-        "aksiyon": "Eksik belgelerin tamamlanması için müşteri ile derhal iletişim kurulmalıdır."
+        "ozet": "Yıldız Üretim A.Ş. projesinde kapama tarihi aşılmış, ancak proje adedi tanımlı limit içinde. Yine de risk bulunmaktadır.",
+        "aksiyon": "Kapama tarihini güncellemek için gerekli belgeleri talep ediniz."
       }
     },
     {
